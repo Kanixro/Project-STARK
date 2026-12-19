@@ -7,7 +7,7 @@ r_usage = psutil.virtual_memory().percent
 
 
 print("=============")
-print("Stark System online")
+print("Stark System online gogoli")
 print("=============")
 print(" ")
 print(f"OS:{platform.system()} ")
