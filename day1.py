@@ -16,10 +16,14 @@ print(f"Python: {platform.python_version()}")
 print(f"CPU : {platform.processor()}")
 print(f"RAM :{ram_gig}" )
 print(f"Ram Usage : {r_usage} %")
-if r_usage > 80.00 :
-    print("Warning: High Memory Usage")
-else:
-    print("Status: Normal")
+if r_usage < 60:
+    print("Status : Normal")
+
+elif 60 <= r_usage < 80:
+    print("Status : Warning")
+
+elif 80 <= r_usage <= 100:
+    print("Status : Critical")
 
 
 
